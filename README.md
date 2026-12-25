@@ -20,6 +20,15 @@
 
 ---
 
+## 🎬 产品演示视频（v4.3.8 产品使用说明 · 剧情合成版）
+
+> 先看实机演示，几分钟看懂 **AI 员工 STUDIO** 双底座工作台的完整能力：
+>
+> - 🚀 **国内高速观看 / 下载（Gitee 源 · 24.3 MB）**：[AI-Staff-Studio-v4.3.8-Demo-Story.mp4](https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v4.3.8-standalone/AI-Staff-Studio-v4.3.8-Demo-Story.mp4)
+> - 🌍 **全球高速观看 / 下载（GitHub 源 · 24.3 MB）**：[AI-Staff-Studio-v4.3.8-Demo-Story.mp4](https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v4.3.8-standalone/AI-Staff-Studio-v4.3.8-Demo-Story.mp4)
+
+---
+
 ## 整体架构与双底座关系
 
 完整商业发行包下载（DSH 插件版 + Pi 独立版）：https://github.com/lesumhui/ai-staff-studio-releases （Gitee 国内高速：https://gitee.com/lesumhui/ai-staff-studio-releases ）
@@ -97,7 +106,7 @@ node examples/mcp-server/index.mjs
 - **购买 ¥99/年 授权 · 直播同款咨询 · 进群交流 · 微信/支付宝赞赏（电话 & 微信同号）**：**`13434766665`**
 
 > ☕ **喜欢这个项目？点个 Star ⭐ 收藏不迷路！**  
-> 欢迎加微信 **`13434766665`** 进交流群探讨 AI 员工与自媒体自动化实战、领取体验或购买 ¥99/年 正式授权，也欢迎微信 / 支付宝随心赞赏支持作者持续更新！
+> 欢迎加微信 **`13434766665`** 进交流群探讨 AI 员工与自媒体自动化实战、领取体验或购买 ¥99/年 正式授权，也欢迎微信 / 支付宝随心赞赏支持作者！
 
 ---
 

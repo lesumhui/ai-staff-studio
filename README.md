@@ -1,32 +1,40 @@
-# AI 员工 STUDIO · 开源生态与扩展开发仓库（AGPL-3.0 · Open-Core）
-
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](./LICENSE)
-[![DSH Pro Release](https://img.shields.io/badge/DSH%20%E5%95%86%E4%B8%9A%E7%89%88-v3.2.0-2563eb.svg)](https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0)
-[![Pi Standalone](https://img.shields.io/badge/Pi%20%E7%8B%AC%E7%AB%8B%E7%89%88-v4.3.8-16a34a.svg)](https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone)
-[![Commercial License](https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%8E%88%E6%9D%83-%C2%A599%2F%E5%B9%B4-ea580c.svg)](https://opc.gz009.com)
-[![Gitee Mirror](https://img.shields.io/badge/Gitee-%E5%9B%BD%E5%86%85%E9%95%9C%E5%83%8F-c71d23.svg)](https://gitee.com/lesumhui/ai-staff-studio)
-
-> **一套真正落地生产力的「双底座 AI 员工团队工作台」开放扩展生态！**  
-> 本仓库采用 **AGPL-3.0** 协议开源，面向开发者提供 **零依赖标准 MCP Server 模板、Skill 技能规范、工作流 JSON 模板与接入文档**。  
-> 想要直接开箱使用完整桌面工作台（16 大业务菜单 + 74+ 内置工具 + 16+ 外部 CLI 调度 + 飞书双向同步 + AI 客服/电商/短剧 Pro）？前往 [**商业授权发行仓库**](https://github.com/lesumhui/ai-staff-studio-releases) 免费下载，**注册即送 24 小时全功能体验，正式授权仅 ¥99 / 年（每天不到 3 毛钱）**！
+<div align="center">
+  <h1>AI 员工 STUDIO · 开源扩展生态</h1>
+  <h2>双底座 AI 员工工作台的 MCP / Skill / Workflow 开放扩展模板库</h2>
+  AGPL-3.0 开源 · 零外部依赖 · 3分钟写好第一个工具 · 一键挂载双底座商业工作台
+  <br /><br />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL%20v3-blue.svg" alt="AGPL v3" /></a>
+  <a href="https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0"><img src="https://img.shields.io/badge/DSH%20%E5%95%86%E4%B8%9A%E7%89%88-v3.2.0-2563eb.svg" alt="DSH Pro" /></a>
+  <a href="https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone"><img src="https://img.shields.io/badge/Pi%20%E7%8B%AC%E7%AB%8B%E7%89%88-v4.3.8-16a34a.svg" alt="Pi Pro" /></a>
+  <a href="https://opc.gz009.com"><img src="https://img.shields.io/badge/%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83-%C2%A599%2F%E5%B9%B4%20(24h%E5%85%8D%E8%B4%B9%E4%BD%93%E9%AA%8C)-ea580c.svg" alt="¥99/年" /></a>
+  <a href="https://gitee.com/lesumhui/ai-staff-studio"><img src="https://img.shields.io/badge/Gitee-%E5%9B%BD%E5%86%85%E9%95%9C%E5%83%8F-c71d23.svg" alt="Gitee" /></a>
+</div>
 
 ---
 
-## 一、整体架构与双底座设计思路
+- 🐙 **零依赖标准 MCP Server 模板**（纯 Node.js JSON-RPC 2.0 `stdio` 协议，自带 `hello_studio` / `word_count` / `headline_score` 3 个自媒体工具与自动化测试）
+- 🧩 **标准 `SKILL.md` 技能模板**（爆款标题教练技能示例，复制即可导入工作台或投稿上架 `opc.gz009.com`）
+- 🔁 **可视化工作流 JSON 模板**（选题 → 60 秒口播脚本 → 封面大字与生图 Prompt 标准流水线）
+- 🚀 **直连双底座商业工作台**（DSH 插件版 `ai-staff-studio-dsh v3.2.0` + Pi 独立便携版 `v4.3.8`，16 大工作台菜单、74+ 内置工具、16+ 外部 CLI、飞书双向同步开箱即用）
+- 🔒 **AGPL-3.0 + Commercial 双重许可**（扩展模板开源学习与共建，商业闭源完整工作台仅 **¥99 / 年**，邮箱注册即送 **24h 全功能免费体验**）
 
-**AI 员工 STUDIO** 创新采用 **「双底座同构 + 开放扩展层」** 架构，让个人创作者、一人公司和开发者团队按需选择运行环境：
+---
+
+## 整体架构与双底座关系
+
+完整商业发行包下载（DSH 插件版 + Pi 独立版）：https://github.com/lesumhui/ai-staff-studio-releases （Gitee 国内高速：https://gitee.com/lesumhui/ai-staff-studio-releases ）
 
 ```mermaid
 flowchart LR
   subgraph Open["开源扩展层（本仓库 · AGPL-3.0）"]
-    MCP["自定义 MCP Server<br/>stdio / HTTP JSON-RPC 2.0"]
-    Skill["Skill 技能包<br/>SKILL.md 规范"]
-    WF["Workflow 工作流模板<br/>JSON 流水线"]
+    MCP["MCP Server 模板<br/>examples/mcp-server/index.mjs"]
+    Skill["Skill 技能模板<br/>examples/skills/viral-title-coach/SKILL.md"]
+    WF["Workflow 流水线模板<br/>examples/workflows/content-pipeline.template.json"]
   end
 
-  subgraph Core["商业工作台双底座（ai-staff-studio-releases）"]
+  subgraph Pro["AI 员工 STUDIO 商业双底座（¥99/年 · 注册送 24h 体验）"]
     DSH["DSH 插件版 v3.2.0<br/>ai-staff-studio-dsh<br/>自动接管 DSH 底层模型"]
-    Pi["Pi 独立便携版 v4.3.8<br/>Electron + Pi 1.10 内核<br/>本地 1B 引擎 + 内置 ego"]
+    Pi["Pi 独立便携版 v4.3.8<br/>Electron + Pi 1.10 并发内核<br/>本地 1B 引擎 + 内置 ego"]
   end
 
   Open -->|"3 分钟一键挂载"| DSH
@@ -35,62 +43,65 @@ flowchart LR
   Pi --> Biz
 ```
 
-### 核心设计哲学
-1. **双底座共存、体验统一**：DSH 插件版（27.7 MB）深度融入 DeepSeek Harness 生态并自动同步覆盖底层 LLM 配置；Pi 独立版（v4.3.8）免装 DSH 解压即用，支持多 AI 员工真并发与本地 1B 轻模型引擎。
-2. **使用授权与 API 彻底分离**：软件授权 **¥99 / 年**（不含 API 绑架），可免费接入你自己的任何 OpenAI 兼容模型，也可按需单购平台 **¥99 / 月包**（含 MiniMax H3 100 秒 720P + 5 小时/周/月流量，双端共用额度）。
-3. **外部 CLI 坚持原生模型**：接入 Claude Code / OpenCode / Codex / Gemini CLI / WorkBuddy (CodeBuddy) / Antigravity 等 16+ CLI 时，绝不用工作台模型去覆盖它们，保留各家 CLI 最强原生能力与登录态。
-4. **本地隐私优先**：业务数据、知识库、密钥（`0600`）全部存在本机，扩展协议完全标准透明。
-
 ---
 
-## 二、开源扩展库（本仓库） vs Pro 商业完整版功能对比
+## 开源扩展版（本仓库） vs Pro 商业完整版
 
-| 板块 / 能力 | 开源扩展模板（本仓库 · AGPL-3.0） | Pro 商业授权版（¥99/年 · [去下载](https://github.com/lesumhui/ai-staff-studio-releases)） |
+| 能力维度 | 开源扩展模板（本仓库 · AGPL-3.0） | Pro 商业授权版（¥99 / 年 · [立即下载](https://github.com/lesumhui/ai-staff-studio-releases)） |
 |---|---|---|
-| **MCP 扩展模板** | ✅ 零依赖 JSON-RPC 2.0 MCP Server + 自动化测试 | ✅ 内置 **74+ 生产级 MCP 工具** + 可视化连接器市场 |
-| **Skill 与工作流模板** | ✅ `SKILL.md` 与工作流 JSON 规范模板 | ✅ **技能进化** + **OPC 六大扩展库**一键安装 + 定时心跳 |
+| **协议与授权** | AGPL-3.0 开源（闭源商用需买商业授权） | **¥99 / 年**（原价 ¥299/年，新用户注册送 **24h 免费体验**） |
+| **MCP / Skill / 工作流** | ✅ 完整零依赖模板 + 开发文档 + 自动化测试 | ✅ 内置 **74+ 生产级 MCP 工具** + 技能自进化 + OPC 六大扩展库 |
 | **创作四大工作台** | — | ✅ **灵感工作台**（17 平台快搜 + 网页转 RSS）· **创作工作台** · **创作分发** · **Flow/短剧 Pro/自动剪辑** |
-| **运营五大工作台** | — | ✅ **内容工作** · **日常排期** · **媒体库**（商汤生图/Sora/H3 视频）· **知识库**（自动注入去重）· **任务管理** |
-| **系统七大工作台** | — | ✅ **总助手会话**（飞书长连接双向同步）· **AI 员工**（多 Agent 房间 + 16+ CLI）· **媒体工作台** · **电商工作台** · **AI 客服** · **AI 获客** · **编排与扩展** |
-| **全局效率工具** | — | ✅ 全局多标签侧栏浏览器（网页一键转 RSS）+ 总助手常驻抽屉 + 内置 `yt-dlp` 下载器 |
+| **运营五大工作台** | — | ✅ **内容工作** · **日常排期** · **媒体库**（商汤生图/H3/Sora 视频）· **知识库**（自动注入去重）· **任务管理** |
+| **系统七大工作台** | — | ✅ **总助手会话**（飞书双向同步）· **AI 员工**（多 Agent 房间 + 16+ 外部 CLI 原生模型）· **媒体/电商/客服/获客/编排扩展** |
+| **API 接入（彻底解耦）** | 支持自接任意 OpenAI 兼容 API | 支持自带任意 API，也支持单购平台 **¥99 / 月包**（MiniMax H3 100 秒 720P + 5 小时/周/月流量，DSH + Pi 共用额度） |
 
 ---
 
-## 三、3 分钟上手：跑通并挂载你的第一个扩展
+## 环境要求
 
-要求：Node.js `>= 20`（零第三方依赖）。
+- Node.js **20+**（零第三方 npm 依赖，无需 `npm install` 即可直接跑通测试与 MCP 示例）
+
+---
+
+## 快速安装与运行（3 分钟跑通）
 
 ```bash
-# 1. 运行内置自动化测试（实测 MCP Server 握手、工具调用、Skill 与工作流模板校验）
+# 1. 克隆开源扩展仓库（国内推荐 Gitee）
+git clone https://gitee.com/lesumhui/ai-staff-studio.git
+cd ai-staff-studio
+
+# 2. 运行内置自动化测试（验证 MCP 握手/工具调用 + Skill 规范 + 工作流模板）
 npm test
 
-# 2. 启动示例 MCP Server（stdio 模式）
+# 3. 启动示例 MCP Server（stdio 模式）
 node examples/mcp-server/index.mjs
 ```
 
-### 一键挂载进 AI 员工 STUDIO
-1. 打开 **AI 员工 STUDIO**（DSH 插件版或 Pi 独立版）→ 左侧 **「扩展 → MCP / 连接器」**；
-2. 添加 `stdio` 连接器：命令填 `node`，参数填 `<你的路径>/examples/mcp-server/index.mjs`；
-3. 点击 **「测试连接」**，即可看到总助手和所有 AI 员工直接调用你的自定义工具！
+### 挂载进 AI 员工 STUDIO
+1. 打开 **AI 员工 STUDIO**（DSH 插件版或 Pi 独立便携版）→ 左侧 **「扩展 → MCP / 连接器」**；
+2. 新建 `stdio` 连接器：命令填 `node`，参数填 `<你的路径>/examples/mcp-server/index.mjs`；
+3. 点击 **「测试连接」**，看到 `hello_studio`、`word_count`、`headline_score` 三个工具即接入成功，总助手和所有 AI 员工立即可调用！
 
-详细开发文档：
+详细开发指南：
 - [MCP 扩展开发与安全接入指南](./docs/MCP-DEVELOPMENT.md)
 - [Skill 技能编写与上架 opc.gz009.com 指南](./docs/SKILL-DEVELOPMENT.md)
 
 ---
 
-## 四、下载 Pro 商业版 · 领取 24h 免费体验 · 赞赏支持
+## 商业版下载 / 交流讨论 / 赞赏支持
 
-- **Pro 商业发行库（DSH 插件版 + Pi 独立版）**：[GitHub Releases](https://github.com/lesumhui/ai-staff-studio-releases) ｜ [Gitee 国内高速源](https://gitee.com/lesumhui/ai-staff-studio-releases)
-- **官网与扩展库（新用户注册送 24h 全功能体验）**：https://opc.gz009.com
-- **平台 API 控制台（¥99/月可选）**：https://api.gz009.com
-- **商业授权（¥99/年） / 商务合作 / 微信赞赏（电话 & 微信同号）**：**`13434766665`**
+- **Pro 商业发行库（DSH 插件版 + Pi 独立版）**：[GitHub Releases](https://github.com/lesumhui/ai-staff-studio-releases) ｜ [Gitee 国内高速](https://gitee.com/lesumhui/ai-staff-studio-releases)
+- **官网与 OPC 扩展库（新用户注册送 24h 全功能体验）**：https://opc.gz009.com
+- **平台 API 控制台**：https://api.gz009.com
+- **购买 ¥99/年 授权 · 直播同款咨询 · 进群交流 · 微信/支付宝赞赏（电话 & 微信同号）**：**`13434766665`**
 
-> ☕ **支持开源与持续迭代**：如果本扩展模板或 AI 员工 STUDIO 帮到你省下了时间、赚到了钱，欢迎点个 **Star ⭐**，或加微信 **`13434766665`** 交流实战、体验商业版，也欢迎微信 / 支付宝随心赞赏支持作者！
+> ☕ **喜欢这个项目？点个 Star ⭐ 收藏不迷路！**  
+> 欢迎加微信 **`13434766665`** 进交流群探讨 AI 员工与自媒体自动化实战、领取体验或购买 ¥99/年 正式授权，也欢迎微信 / 支付宝随心赞赏支持作者持续更新！
 
 ---
 
 ## 双重许可说明（AGPL-3.0 + Commercial）
 
-1. 本仓库内所有扩展模板、示例代码与文档采用 **GNU AGPL-3.0** 协议开源（见 [LICENSE](./LICENSE)）。
-2. 如需将本仓库代码用于闭源商业产品、SaaS 服务，或购买完整 **AI 员工 STUDIO Pro 商业授权（¥99/年）**，请联系微信 `13434766665` 或访问 `https://opc.gz009.com`。
+1. 本仓库代码与模板采用 **GNU AGPL-3.0** 协议开源（见 [LICENSE](./LICENSE)）。
+2. 如需用于闭源商业产品、SaaS 服务，或购买完整 **AI 员工 STUDIO Pro 商业授权（¥99/年）**，请联系微信 `13434766665` 或访问 `https://opc.gz009.com`。
